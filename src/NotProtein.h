@@ -31,6 +31,10 @@ public:
     typename vector<SelfType *>::iterator iter();
 
 
+    // Idx
+    size_t idx();
+
+
     // Prev
     SelfType *prev(int shiftLen = 1);
 
