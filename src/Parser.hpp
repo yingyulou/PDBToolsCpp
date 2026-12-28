@@ -50,7 +50,7 @@ Protein *load(const string &pdbFilePath, bool parseHBool = false)
 
     if (!f)
     {
-        throw runtime_error(pdbFilePath + " not exists");
+        throw runtime_error("Can not open " + pdbFilePath);
     }
 
     Protein *proPtr = new Protein(path(pdbFilePath).stem().string());

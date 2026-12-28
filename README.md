@@ -1,8 +1,8 @@
-# PDBToolsCpp
+# PDBTools
 
 PDB文件解析与坐标线性代数运算工具集。
 
-PDB文件在PDBToolsCpp中将被解析为4个层级：Protein -> Chain -> Residue -> Atom
+PDB文件在PDBTools中将被解析为4个层级：Protein -> Chain -> Residue -> Atom
 
 **本文档中所有的“角度”均指弧度制角度；所有的“旋转矩阵”均指右乘旋转矩阵。**
 
@@ -13,7 +13,7 @@ PDB文件在PDBToolsCpp中将被解析为4个层级：Protein -> Chain -> Residu
 * 导入"PDBTools"头文件即可使用：
 
 ``` Cpp
-#include <PDBToolsCpp/PDBTools>
+#include <PDBTools/PDBTools>
 ```
 
 * 编译依赖：
@@ -22,7 +22,7 @@ PDB文件在PDBToolsCpp中将被解析为4个层级：Protein -> Chain -> Residu
 2. Eigen
 
 * 编译器需支持GNU C++17或以上标准
-* PDBToolsCpp的所有接口均位于namespace PDBTools下
+* PDBTools的所有接口均位于namespace PDBTools下
 
 ## 1. PDB文件解析
 
